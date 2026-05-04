@@ -1,8 +1,16 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { SerieList } from './serie-list/serie-list';
 
 @NgModule({
-  declarations: [],
-  imports: [CommonModule],
+  declarations: [
+    SerieList
+  ],
+  imports: [
+    CommonModule
+  ],
+  exports: [
+    SerieList
+  ]
 })
-export class SerieModule {}
+export class SerieModule { }
